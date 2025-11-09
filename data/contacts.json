@@ -1,0 +1,10 @@
+[ {
+  "id" : 1,
+  "nombre" : "sergio",
+  "telefono" : "3217058135",
+  "email" : "veloza@gmail.com",
+  "direccion" : "3217058135",
+  "notas" : "Holii nota 1",
+  "createdAt" : "2025-11-09T23:13:25.834866500Z",
+  "updatedAt" : "2025-11-09T23:13:25.834866500Z"
+} ]
